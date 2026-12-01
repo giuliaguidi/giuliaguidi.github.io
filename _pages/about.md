@@ -35,6 +35,8 @@ Recent lighting talk [slides](https://drive.google.com/file/d/1x_jTEeNsHiLc95DhI
 
 Recent Updates
 ------
+- Congratulations to [Qingyao Sun](https://nalzok.github.io/) for passing his [A exam](https://gradschool.cornell.edu/academic-progress/degrees-fields/research-degree-requirements/advancing-to-doctoral-candidacy/)!
+
 - Our paper [“Mixed-Precision Communication-Avoiding SGD for Generalized Linear Models on GPUs,”](https://arxiv.org/abs/2606.18463) with [Aditya Devarakonda](https://cs.wfu.edu/people/faculty/aditya-devarakonda/) and [Irene Simó Muñoz](https://isimo00.github.io/), has been accepted to ACM Transactions on Mathematical Software (TOMS) for the special issue on Mixed-Precision Techniques for HPC Algorithms and Applications using Hardware Accelerators.
 
 - I’m thrilled to have been selected as one of five Rising Innovators at the [RISE 2026 workshop](https://ayeshaafzal91.github.io/rise/) (Rising Innovators in Sustainable Exacomputing) at SC26 in Chicago! Come hear my lightning talk, “Sparse by Nature, Parallel by Design: HPC for the Life Sciences,” during the Rising Innovators Research Showcases on Sunday, November 15, 2026, at 12:00 PM in Room W178b.
@@ -53,12 +55,10 @@ Recent Updates
 
 - I have been awarded the [NSF CAREER Award](https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2542947) to support research on sparse linear algebra as a unifying abstraction for portable, scalable scientific computing. A huge thank you to the ALPS Lab students and collaborators, and to the mentors and colleagues who supported this proposal. Really excited for what's ahead!
 
-<!-- 
 - Congratulations to [Julian Bellavita](https://hooninator.github.io/website.github.io/) for passing his [A exam](https://gradschool.cornell.edu/academic-progress/degrees-fields/research-degree-requirements/advancing-to-doctoral-candidacy/)!
 
-
 - [Victor Kamel](https://www.cs.toronto.edu/~vkamel/) will join the ALPS Lab in Fall 2026 from the University of Toronto to pursue his PhD in Computer Science at Cornell!
--->
+
 - [Irene Simó](https://isimo00.github.io/) will present her poster, "Low-Precision SpMV and s-step SGD on Processing-in-Memory," at IPDPS26 in New Orleans, May 25–29, as part of the [IPDPS PhD Forum](https://www.ipdps.org/ipdps2026/2026-phd-forum.html). 
 
 - Our work "Ocean: Fast Estimation-Based Sparse General Matrix-Matrix Multiplication on GPU" led by [Yifan Li](https://l.iyi.fan/) has been accepted to [ICS 2026](https://dipsa-qub.github.io/ICS2026-webpage/). Ocean replaces the costly symbolic pass in GPU SpGEMM with fast HyperLogLog estimation.
