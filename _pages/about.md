@@ -39,7 +39,7 @@ Recent Updates
 
 - Congratulations to [Qingyao Sun](https://nalzok.github.io/) for passing his [A exam](https://gradschool.cornell.edu/academic-progress/degrees-fields/research-degree-requirements/advancing-to-doctoral-candidacy/)!
 
-- Our paper [“Mixed-Precision Communication-Avoiding SGD for Generalized Linear Models on GPUs,”](https://arxiv.org/abs/2606.18463) with [Aditya Devarakonda](https://cs.wfu.edu/people/faculty/aditya-devarakonda/) and [Irene Simó Muñoz](https://isimo00.github.io/), has been accepted to ACM Transactions on Mathematical Software (TOMS) for the special issue on Mixed-Precision Techniques for HPC Algorithms and Applications using Hardware Accelerators.
+- Our paper [“Mixed-Precision Communication-Avoiding SGD for Generalized Linear Models on GPUs,”](https://arxiv.org/abs/2606.18463) with [Prof. Aditya Devarakonda](https://cs.wfu.edu/people/faculty/aditya-devarakonda/) and [Irene Simó Muñoz](https://isimo00.github.io/), has been accepted to ACM Transactions on Mathematical Software (TOMS) for the special issue on Mixed-Precision Techniques for HPC Algorithms and Applications using Hardware Accelerators.
 
 - I’m thrilled to have been selected as one of five Rising Innovators at the [RISE 2026 workshop](https://ayeshaafzal91.github.io/rise/) (Rising Innovators in Sustainable Exacomputing) at SC26 in Chicago!
 
