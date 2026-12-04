@@ -41,9 +41,9 @@ Recent Updates
 
 - Our paper [“Mixed-Precision Communication-Avoiding SGD for Generalized Linear Models on GPUs,”](https://arxiv.org/abs/2606.18463) with [Aditya Devarakonda](https://cs.wfu.edu/people/faculty/aditya-devarakonda/) and [Irene Simó Muñoz](https://isimo00.github.io/), has been accepted to ACM Transactions on Mathematical Software (TOMS) for the special issue on Mixed-Precision Techniques for HPC Algorithms and Applications using Hardware Accelerators.
 
-- I’m thrilled to have been selected as one of five Rising Innovators at the [RISE 2026 workshop](https://ayeshaafzal91.github.io/rise/) (Rising Innovators in Sustainable Exacomputing) at SC26 in Chicago! Come hear my lightning talk, “Sparse by Nature, Parallel by Design: HPC for the Life Sciences,” during the Rising Innovators Research Showcases on Sunday, November 15, 2026, at 12:00 PM in Room W178b.
+- I’m thrilled to have been selected as one of five Rising Innovators at the [RISE 2026 workshop](https://ayeshaafzal91.github.io/rise/) (Rising Innovators in Sustainable Exacomputing) at SC26 in Chicago!
 
-- Big news! I’m thrilled and deeply honored to be an [Invited Speaker at SC26](https://sc26.supercomputing.org/program/invited-talks/), the premier international conference for high performance computing, in Chicago (November 15 to 20, 2026)! I’ll present “Sparse Linear Algebra as a Computational Paradigm for Life Sciences Computation” on Tuesday, November 17, at 11:15 AM in the “AI in Healthcare and Cancer Research” session, alongside Eric Stahlberg of MD Anderson Cancer Center.
+- Big news! I’m thrilled and deeply honored to be an [Invited Speaker at SC26](https://sc26.supercomputing.org/program/invited-talks/), the premier international conference for high performance computing, in Chicago (November 15 to 20, 2026)! I’ll present “Sparse Linear Algebra as a Computational Paradigm for Life Sciences Computation” on Tuesday, November 17, at 11:15 AM in the “AI in Healthcare and Cancer Research” session.
 
 - [Yifan Li](https://l.iyi.fan/) is going to present our recent work ["Sparse Linear Algebra Accelerates Genotype Representation Graph Computation at Biobank Scale"](https://www.biorxiv.org/content/10.64898/2026.09.10.750583v1.full.pdf) at the Sys4Health Workshop at [SOSP 2026](https://sigops.org/s/conferences/sosp/2026/)! 
 
@@ -53,8 +53,7 @@ Recent Updates
 
 - I'm thrilled to serve as Program Co-Chair for [ACM ICS 2027](https://www.ics-conference.org/), to be held in Atlanta next June during [ACM FCRC](https://fcrc.acm.org/), together with [Prof. Daniel Wong](https://www.danielwong.org/) (UC Riverside).
 
-- Congratulations to [Yifan Li](https://l.iyi.fan/) (and team!) for receiving the [Best Poster Award](https://www.linkedin.com/posts/giulia-guidi_ics26-hpc-sparselinearalgebra-activity-7480921041255563265-RFc0?utm_source=share&utm_medium=member_desktop&rcm=ACoAABeR7YoBDMddkw_b6zRYkBnNLxEXFhYdKU0) at [ICS26](https://dipsa-qub.github.io/ICS2026-webpage/) for his poster "Faster Biobank-Scale Analysis through Sparse Linear Algebra". More on this work soon!
-
+- Congratulations to [Yifan Li](https://l.iyi.fan/) (and team!) for receiving the [Best Poster Award](https://www.linkedin.com/posts/giulia-guidi_ics26-hpc-sparselinearalgebra-activity-7480921041255563265-RFc0?utm_source=share&utm_medium=member_desktop&rcm=ACoAABeR7YoBDMddkw_b6zRYkBnNLxEXFhYdKU0) at [ICS26](https://dipsa-qub.github.io/ICS2026-webpage/) for his poster "Faster Biobank-Scale Analysis through Sparse Linear Algebra".
 - I have been awarded the [NSF CAREER Award](https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2542947) to support research on sparse linear algebra as a unifying abstraction for portable, scalable scientific computing. A huge thank you to the ALPS Lab students and collaborators, and to the mentors and colleagues who supported this proposal. Really excited for what's ahead!
 
 - Congratulations to [Julian Bellavita](https://hooninator.github.io/website.github.io/) for passing his [A exam](https://gradschool.cornell.edu/academic-progress/degrees-fields/research-degree-requirements/advancing-to-doctoral-candidacy/)!
