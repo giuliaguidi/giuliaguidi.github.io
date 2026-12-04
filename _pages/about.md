@@ -35,6 +35,8 @@ Recent lighting talk [slides](https://drive.google.com/file/d/1x_jTEeNsHiLc95DhI
 
 Recent Updates
 ------
+- Our proposal, "Gene-by-Environment Analyses at Biobank Scale on GPUs," in collaboration with [Prof. Shaila Musharoff](https://musharofflab.github.io/index.html) and [Prof. Adam Boyko](https://www.vet.cornell.edu/about-us/people/adam-boyko-phd), has received a 2026 Seed Grant from the [Cornell Center for Vertebrate Genomics](https://cvg.cornell.edu/)! 
+
 - Congratulations to [Qingyao Sun](https://nalzok.github.io/) for passing his [A exam](https://gradschool.cornell.edu/academic-progress/degrees-fields/research-degree-requirements/advancing-to-doctoral-candidacy/)!
 
 - Our paper [“Mixed-Precision Communication-Avoiding SGD for Generalized Linear Models on GPUs,”](https://arxiv.org/abs/2606.18463) with [Aditya Devarakonda](https://cs.wfu.edu/people/faculty/aditya-devarakonda/) and [Irene Simó Muñoz](https://isimo00.github.io/), has been accepted to ACM Transactions on Mathematical Software (TOMS) for the special issue on Mixed-Precision Techniques for HPC Algorithms and Applications using Hardware Accelerators.
